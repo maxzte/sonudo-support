@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Built-in AI FAQ — Sonudo: Listening Trainer for YouTube Music</title>
+    <style>
+      :root {
+        color-scheme: dark;
+      }
+      body {
+        margin: 0;
+        padding: 40px 20px;
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        background: #131313;
+        color: #e2e2e2;
+        line-height: 1.65;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        background: #1b1b1b;
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        border-radius: 16px;
+        padding: 32px;
+      }
+      h1 {
+        margin-top: 0;
+        color: #ffffff;
+        font-size: 26px;
+      }
+      h2 {
+        margin-top: 28px;
+        color: #ffffff;
+        font-size: 18px;
+      }
+      code {
+        background: rgba(255, 255, 255, 0.08);
+        padding: 2px 6px;
+        border-radius: 6px;
+        font-size: 0.92em;
+      }
+      a {
+        color: #60a5fa;
+      }
+      .note {
+        margin-top: 16px;
+        padding: 12px 16px;
+        background: rgba(96, 165, 250, 0.08);
+        border-left: 3px solid #60a5fa;
+        border-radius: 6px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Built-in AI (Smart Word Explanations &amp; Translation) FAQ</h1>
+      <p>
+        Sonudo uses Chrome's built-in on-device AI (<strong>Gemini Nano</strong>
+        via <code>LanguageModel</code> and <code>Translator</code>) to explain
+        words in context and translate lyrics locally on your computer.
+      </p>
+
+      <h2>System Requirements</h2>
+      <p>To use built-in AI features automatically, you need:</p>
+      <ul>
+        <li>
+          <strong>Google Chrome 138 or newer</strong> on a
+          <strong>desktop computer</strong> (Windows, macOS, or Linux — mobile
+          devices are not supported).
+        </li>
+        <li>
+          <strong>Sufficient hardware</strong>: at least
+          <strong>22 GB of free disk space</strong> (for downloading the
+          on-device model) and either <strong>&gt; 4 GB VRAM</strong> on your
+          GPU or <strong>16+ GB RAM with 4+ CPU cores</strong>.
+        </li>
+        <li>
+          <strong>Unmetered network connection</strong> for the initial one-time
+          model download.
+        </li>
+      </ul>
+      <div class="note">
+        <strong>Note:</strong> All other Sonudo features — synchronized lyrics,
+        listening challenges, dictionary lookups, audio pronunciation, and
+        flashcards — work on any Chrome version without built-in AI.
+      </div>
+
+      <h2>How to Enable Built-in AI Manually (if not active automatically)</h2>
+      <p>
+        If you have Chrome 138+ on desktop and AI explanations are still
+        unavailable, you can enable the required Chrome flags:
+      </p>
+      <ol>
+        <li>
+          Open a new tab and go to
+          <code>chrome://flags/#prompt-api-for-gemini-nano</code>. Set it to
+          <strong>Enabled</strong>.
+        </li>
+        <li>
+          Go to <code>chrome://flags/#optimization-guide-on-device-model</code>.
+          Set it to <strong>Enabled BypassPerfRequirement</strong>.
+        </li>
+        <li>
+          Click <strong>Relaunch</strong> at the bottom of the page to restart
+          Chrome.
+        </li>
+        <li>
+          Open YouTube Music and use <strong>Alt+Click</strong> on any word —
+          Chrome will download the on-device model in the background on first
+          use (this may take a few minutes).
+        </li>
+      </ol>
+      <p>
+        If it still doesn't activate, open
+        <code>chrome://on-device-internals</code> to check the model download
+        status or report an issue on
+        <a
+          href="https://github.com/maxzte/sonudo-support/issues"
+          target="_blank"
+          rel="noopener noreferrer"
+          >sonudo-support</a
+        >.
+      </p>
+    </main>
+  </body>
+</html>
